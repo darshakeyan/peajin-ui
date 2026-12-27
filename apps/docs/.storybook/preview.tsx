@@ -3,6 +3,11 @@ import type { Preview } from "@storybook/react-vite"
 import { Toaster, TooltipProvider } from "@peajin/ui"
 import defaultTheme from "@peajin/tokens/themes/default.css?inline"
 import arthvyaTheme from "@peajin/tokens/themes/arthvya.css?inline"
+import "@fontsource/inter/400.css"
+import "@fontsource/inter/500.css"
+import "@fontsource/inter/600.css"
+import "@fontsource/ibm-plex-mono/400.css"
+import "@fontsource/ibm-plex-mono/500.css"
 import "./preview.css"
 
 const themes: Record<string, string> = { default: defaultTheme, arthvya: arthvyaTheme }

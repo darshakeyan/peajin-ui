@@ -53,6 +53,12 @@ export const TabsLine: Story = {
         <TabsTrigger value="monthly">Monthly</TabsTrigger>
         <TabsTrigger value="yearly">Yearly</TabsTrigger>
       </TabsList>
+      <TabsContent value="monthly" className="text-sm text-muted-foreground">
+        Billed every month.
+      </TabsContent>
+      <TabsContent value="yearly" className="text-sm text-muted-foreground">
+        Billed once a year, two months free.
+      </TabsContent>
     </Tabs>
   ),
 }

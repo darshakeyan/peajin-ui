@@ -78,7 +78,7 @@ export const SwitchAndSlider: Story = {
         <Switch id="marketing" />
       </div>
       <Slider defaultValue={[40]} max={100} step={1} aria-label="Volume" />
-      <Slider defaultValue={[20, 80]} max={100} step={1} aria-label="Range" />
+      <Slider defaultValue={[20, 80]} max={100} step={1} thumbLabels={["Minimum", "Maximum"]} />
     </div>
   ),
 }

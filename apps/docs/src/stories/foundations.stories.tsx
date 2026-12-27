@@ -11,7 +11,7 @@ const colorTokens = [
   ["destructive", "background"],
   ["border", "foreground"],
   ["input", "foreground"],
-  ["ring", "background"],
+  ["ring", "foreground"],
 ] as const
 
 const chartTokens = ["chart-1", "chart-2", "chart-3", "chart-4", "chart-5"]
@@ -35,7 +35,7 @@ export const Colors: Story = {
           style={{ background: `var(--${bg})`, color: `var(--${fg})` }}
         >
           <span className="font-medium">{bg}</span>
-          <span className="font-mono opacity-70">--{bg}</span>
+          <span className="font-mono">--{bg}</span>
         </div>
       ))}
     </div>

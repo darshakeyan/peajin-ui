@@ -57,7 +57,7 @@ interface LabelWithTooltipProps {
 }
 
 export function LabelWithTooltip({ label, tooltip, className, htmlFor, labelId }: LabelWithTooltipProps) {
-  const textClassName = cn("inline-flex items-center gap-1.5", className)
+  const textClassName = cn("inline-flex items-center gap-1.5 text-sm font-medium", className)
 
   return (
     <span className="inline-flex items-center gap-1.5">

@@ -9,8 +9,9 @@
     "review": "node scripts/review.mjs"
   },
   "dependencies": {
+    "@fontsource/geist": "^6.0.1",
     "@fontsource/ibm-plex-mono": "^5.3.2",
-    "@fontsource/inter": "^5.3.2",
+    "@fontsource/outfit": "^6.0.0",
     "@peajin/tokens": "workspace:*",
     "@peajin/ui": "workspace:*",
     "lucide-react": "^1.16.0",

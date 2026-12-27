@@ -116,18 +116,23 @@ In Next.js you can import Peajin components directly into Server Components. Int
 
 ### 5. Load the theme's fonts
 
-Themes name their fonts but don't download them. The `arthvya` theme uses Inter and IBM Plex Mono, so load those in your app, for example:
+Themes name their fonts but don't download them. The `arthvya` theme uses Geist (body), Outfit (headings) and IBM Plex Mono.
 
-```bash
-pnpm add @fontsource/inter @fontsource/ibm-plex-mono
-```
+With Next.js, load them with `next/font` and expose the variables the theme looks for:
 
 ```tsx
-import "@fontsource/inter/400.css"
-import "@fontsource/inter/500.css"
-import "@fontsource/inter/600.css"
-import "@fontsource/ibm-plex-mono/400.css"
+import { Geist, IBM_Plex_Mono, Outfit } from "next/font/google"
+
+const geist = Geist({ subsets: ["latin"], variable: "--font-geist" })
+const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" })
+const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-ibm-plex-mono" })
+
+// <html className={`${geist.variable} ${outfit.variable} ${plexMono.variable}`}>
 ```
+
+Don't name a `next/font` variable `--font-sans`, `--font-heading` or `--font-mono`; Peajin's tokens already use those names.
+
+In other setups, load the fonts by family name, for example with `@fontsource/geist`, `@fontsource/outfit` and `@fontsource/ibm-plex-mono`.
 
 The `default` theme uses system fonts and needs nothing.
 

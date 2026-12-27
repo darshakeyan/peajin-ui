@@ -20,12 +20,15 @@ importers:
 
   apps/docs:
     dependencies:
+      '@fontsource/geist':
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource/ibm-plex-mono':
         specifier: ^5.3.2
         version: 5.3.2
-      '@fontsource/inter':
-        specifier: ^5.3.2
-        version: 5.3.2
+      '@fontsource/outfit':
+        specifier: ^6.0.0
+        version: 6.0.0
       '@peajin/tokens':
         specifier: workspace:*
         version: link:../../packages/tokens
@@ -405,11 +408,14 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
+  '@fontsource/geist@6.0.1':
+    resolution: {integrity: sha512-h6hGmfEm5lMd8PFJ6+Bc3iR1AydF/LdbhGahs5M9of9eFB/czNxns++zCk+foBsAdkOWTo5+vambtulS179vSg==}
+
   '@fontsource/ibm-plex-mono@5.3.2':
     resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
 
-  '@fontsource/inter@5.3.2':
-    resolution: {integrity: sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w==}
+  '@fontsource/outfit@6.0.0':
+    resolution: {integrity: sha512-GubOcuAWgNWAnaJ9fscQBNNB/kL0kPS0xm9sqX9RI9WpP0vqfVOd+186KztcRuWKmOMmBBzOrC8RQTGUyv5xbg==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -2520,9 +2526,11 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
+  '@fontsource/geist@6.0.1': {}
+
   '@fontsource/ibm-plex-mono@5.3.2': {}
 
-  '@fontsource/inter@5.3.2': {}
+  '@fontsource/outfit@6.0.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

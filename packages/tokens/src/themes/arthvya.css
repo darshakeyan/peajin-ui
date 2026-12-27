@@ -1,8 +1,12 @@
-/* Arthvya: indigo primary, violet charts, tighter radius. */
+/*
+  Arthvya: indigo primary, violet charts, tighter radius.
+  Fonts: Geist (body), Outfit (headings), IBM Plex Mono. With next/font, expose them as
+  --font-geist, --font-outfit and --font-ibm-plex-mono; otherwise the family names are used.
+*/
 :root {
-  --typeface-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --typeface-heading: var(--typeface-sans);
-  --typeface-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --typeface-sans: var(--font-geist, "Geist"), ui-sans-serif, system-ui, sans-serif;
+  --typeface-heading: var(--font-outfit, "Outfit"), var(--typeface-sans);
+  --typeface-mono: var(--font-ibm-plex-mono, "IBM Plex Mono"), ui-monospace, SFMono-Regular, Menlo, monospace;
   --radius: 0.45rem;
 
   --background: oklch(1 0 0);

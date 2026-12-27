@@ -1,0 +1,7 @@
+/*
+  Import after `@import "tailwindcss";`, then import one theme from @peajin/tokens/themes.
+  @source lets Tailwind generate the classes used inside the compiled components.
+*/
+@import "@peajin/tokens";
+
+@source "./dist";

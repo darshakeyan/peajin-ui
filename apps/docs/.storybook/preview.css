@@ -2,3 +2,4 @@
 @import "@peajin/tokens";
 
 @source "../../../packages/ui/src";
+@source "../src";

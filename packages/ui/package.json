@@ -3,7 +3,22 @@
   "version": "0.1.0",
   "description": "Peajin UI components: accessible behavior from Radix, look from Peajin tokens.",
   "license": "UNLICENSED",
-  "private": true,
+  "keywords": [
+    "react",
+    "design-system",
+    "components",
+    "radix",
+    "tailwindcss"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darshakeyan/peajin-ui.git",
+    "directory": "packages/ui"
+  },
+  "homepage": "https://github.com/darshakeyan/peajin-ui#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": [
     "*.css"
@@ -27,7 +42,8 @@
     "build": "tsc -p tsconfig.build.json",
     "dev": "tsc -p tsconfig.build.json --watch",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "clean": "rm -rf dist"
+    "clean": "rm -rf dist",
+    "prepublishOnly": "pnpm build"
   },
   "dependencies": {
     "@peajin/tokens": "workspace:*",

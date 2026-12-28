@@ -3,10 +3,20 @@
   "changelog": "@changesets/cli/changelog",
   "commit": false,
   "fixed": [],
-  "linked": [["@peajin/ui", "@peajin/tokens"]],
-  "access": "restricted",
+  "linked": [
+    [
+      "@peajin/ui",
+      "@peajin/tokens"
+    ]
+  ],
+  "access": "public",
   "baseBranch": "main",
   "updateInternalDependencies": "patch",
-  "privatePackages": { "version": true, "tag": false },
-  "ignore": ["@peajin/docs"]
+  "privatePackages": {
+    "version": true,
+    "tag": false
+  },
+  "ignore": [
+    "@peajin/docs"
+  ]
 }

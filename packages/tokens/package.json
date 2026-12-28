@@ -3,7 +3,21 @@
   "version": "0.1.0",
   "description": "Peajin design tokens: Tailwind v4 theme mapping, state variants and theme presets.",
   "license": "UNLICENSED",
-  "private": true,
+  "keywords": [
+    "design-tokens",
+    "tailwindcss",
+    "theme",
+    "css-variables"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darshakeyan/peajin-ui.git",
+    "directory": "packages/tokens"
+  },
+  "homepage": "https://github.com/darshakeyan/peajin-ui#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "sideEffects": [
     "*.css"
   ],

@@ -19,35 +19,17 @@ Requirements: React 19, Tailwind CSS v4. Works with Next.js (App Router, includi
 
 ### 1. Install
 
-The packages aren't published to a registry yet. Until they are, install them from local tarballs built from this repo.
-
-In the Peajin repo:
+Both packages are published on the public npm registry:
 
 ```bash
-pnpm install
-pnpm build
-pnpm --filter @peajin/tokens --filter @peajin/ui pack --pack-destination "$HOME/peajin-packs"
+pnpm add @peajin/ui @peajin/tokens
 ```
 
-In your app's `package.json` (use the absolute path to your `peajin-packs` folder; pnpm doesn't expand `~`):
+If your machine's global `~/.npmrc` points to a private or work registry, add a project `.npmrc` so `@peajin` packages always come from npm:
 
-```json
-{
-  "dependencies": {
-    "@peajin/tokens": "file:/Users/<you>/peajin-packs/peajin-tokens-0.1.0.tgz",
-    "@peajin/ui": "file:/Users/<you>/peajin-packs/peajin-ui-0.1.0.tgz"
-  }
-}
+```ini
+@peajin:registry=https://registry.npmjs.org/
 ```
-
-`@peajin/ui` depends on `@peajin/tokens`, which pnpm would otherwise look for on the npm registry. Point it at the local tarball in your app's `pnpm-workspace.yaml`:
-
-```yaml
-overrides:
-  "@peajin/tokens": "file:/Users/<you>/peajin-packs/peajin-tokens-0.1.0.tgz"
-```
-
-Then run `pnpm install`. Repeat the pack step and reinstall whenever Peajin changes.
 
 Your app also needs Tailwind CSS v4 set up: `@tailwindcss/postcss` for Next.js, or `@tailwindcss/vite` for Vite.
 
@@ -254,7 +236,17 @@ pnpm version-packages     # apply version bumps and changelogs
 pnpm build
 ```
 
-Then repack the tarballs (step 1 of "Use Peajin in an app") and reinstall them in your apps.
+Then publish. pnpm replaces `workspace:*` with real versions when it packs, and publishing needs your 2FA code. Publish `@peajin/tokens` before `@peajin/ui`, because `@peajin/ui` depends on it:
+
+```bash
+mkdir -p /tmp/peajin-pub
+(cd packages/tokens && pnpm pack --pack-destination /tmp/peajin-pub)
+(cd packages/ui && pnpm pack --pack-destination /tmp/peajin-pub)
+npm publish /tmp/peajin-pub/peajin-tokens-<version>.tgz --access public --userconfig="$HOME/.npmrc-personal"
+npm publish /tmp/peajin-pub/peajin-ui-<version>.tgz --access public --userconfig="$HOME/.npmrc-personal"
+```
+
+`--userconfig` keeps the personal npm login separate from any work npm config in `~/.npmrc`. Then run `pnpm update @peajin/ui @peajin/tokens` in your apps.
 
 ### Repo setup notes
 

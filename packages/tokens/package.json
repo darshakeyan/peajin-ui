@@ -1,8 +1,8 @@
 {
   "name": "@peajin/tokens",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Peajin design tokens: Tailwind v4 theme mapping, state variants and theme presets.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": [
     "design-tokens",
     "tailwindcss",

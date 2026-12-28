@@ -1,8 +1,8 @@
 {
   "name": "@peajin/ui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Peajin UI components: accessible behavior from Radix, look from Peajin tokens.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": [
     "react",
     "design-system",

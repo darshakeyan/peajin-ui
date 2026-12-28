@@ -2,7 +2,7 @@
   "name": "@peajin/config",
   "version": "0.1.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "files": [
     "tsconfig.*.json"
   ],

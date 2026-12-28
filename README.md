@@ -252,3 +252,7 @@ npm publish /tmp/peajin-pub/peajin-ui-<version>.tgz --access public --userconfig
 
 - This repo's `.npmrc` points to the public npm registry, so installs don't go through any global or work registry.
 - The GitHub repository uses the SHA-256 git object format, so clone it with a recent version of git.
+
+## License
+
+[MIT](./LICENSE)
